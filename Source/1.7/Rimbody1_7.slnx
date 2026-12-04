@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="Rimbody.csproj" />
+  <Project Path="Mods/BigAndSmallCompatibility/BigAndSmallCompatibility.csproj" />
+  <Project Path="Mods/CombatExtended/CombatExtended.csproj" />
+  <Project Path="Mods/CombatTrainingCompatibility/CombatTrainingCompatibility.csproj" />
+  <Project Path="Mods/DubsBadHygieneCompatibility/DubsBadHygieneCompatibility.csproj" />
+  <Project Path="Mods/GiddyUpCompatibility/GiddyUpCompatibility.csproj" />
+  <Project Path="Mods/IndividualitryCompatibility/IndividualityCompatibility.csproj" />
+  <Project Path="Mods/VFEAndroidCompatibility/VFEAndroidCompatibility.csproj" />
+</Solution>
