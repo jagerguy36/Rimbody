@@ -183,6 +183,7 @@ namespace Maux36.Rimbody
                 pawn.SetPawnBodyAngleOverride(-1f);
                 Rimbody_Utility.TryGainGymThought(pawn);
                 Rimbody_Utility.AddMemory(compPhysique, RimbodyWorkoutCategory.Balance, exWorkout.id);
+                if (pawn.carryTracker.CarriedThing != TargetThingA) return;
                 Job haulJob = new WorkGiver_HaulGeneral().JobOnThing(pawn, pawn.carryTracker.CarriedThing);
                 if (haulJob?.TryMakePreToilReservations(pawn, true) ?? false)
                 {
