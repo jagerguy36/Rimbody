@@ -144,6 +144,8 @@ namespace Maux36.Rimbody
                 RimbodySettings.genderDifference = true;
                 RimbodySettings.showFleck = true;
                 RimbodySettings.useFatigue = true;
+                RimbodySettings.workoutDuringRecTime = true;
+                RimbodySettings.useRecToSelect = false;
                 RimbodySettings.CalcEveryTick = 75;
                 RimbodySettings.fatThresholdFat = 35f;
                 RimbodySettings.fatThresholdThin = 15f;
@@ -171,7 +173,7 @@ namespace Maux36.Rimbody
                     CompToHumanlikes.GenerateRaceSettings(false);
                 }
                 listing_Standard.End();
-                Rect outRect = new Rect(warningRect.x, 100f, warningRect.width, inRect.height - 10f);
+                Rect outRect = new Rect(warningRect.x, 100f, warningRect.width, inRect.height - 110f);
                 Rect val = new Rect(0f, 0f, outRect.width - 30f, (float)RimbodySettings.raceOption.Count * 24f);
                 Widgets.BeginScrollView(outRect, ref rightScrollPosition, val);
                 listing_Standard.Begin(val);
