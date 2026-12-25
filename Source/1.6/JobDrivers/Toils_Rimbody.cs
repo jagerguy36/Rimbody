@@ -53,6 +53,7 @@ namespace Maux36.Rimbody
                 if (workoutLocation == IntVec3.Invalid)
                 {
                     actor.jobs.curDriver.EndJobWith(JobCondition.Incompletable);
+                    return;
                 }
                 if (foundSeat != null)
                 {
