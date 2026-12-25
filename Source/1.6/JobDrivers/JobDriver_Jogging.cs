@@ -137,7 +137,7 @@ namespace Maux36.Rimbody
                 {
                     return false;
                 }
-                if (r.DangerFor(searcher) == Danger.Some)
+                if (r.DangerFor(searcher) != Danger.None)
                 {
                     return false;
                 }
@@ -163,6 +163,7 @@ namespace Maux36.Rimbody
             return interestTarget.IsValid;
             bool CellValidator(IntVec3 c)
             {
+                if (c.IsForbidden(searcher)) return false;
                 TerrainDef terrain = c.GetTerrain(searcher.Map);
                 if (!terrain.avoidWander)
                 {
