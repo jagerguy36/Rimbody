@@ -831,6 +831,7 @@ namespace Maux36.Rimbody
                     BodyFat = -1f;
                     MuscleMass = -1f;
                 }
+                if (Rimbody.StatModuleLoaded) brawn = GetBrawnValue();
                 return true;
             }
             return false;
