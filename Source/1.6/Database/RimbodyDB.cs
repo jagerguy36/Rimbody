@@ -117,13 +117,13 @@ namespace Maux36.Rimbody
                 switch (workout.Category)
                 {
                     case RimbodyWorkoutCategory.Strength:
-                        StrengthTargets.Add(targetDef);
+                        if (!StrengthTargets.Contains(targetDef)) StrengthTargets.Add(targetDef);
                         break;
                     case RimbodyWorkoutCategory.Balance:
-                        BalanceTargets.Add(targetDef);
+                        if (!BalanceTargets.Contains(targetDef)) BalanceTargets.Add(targetDef);
                         break;
                     case RimbodyWorkoutCategory.Cardio:
-                        CardioTargets.Add(targetDef);
+                        if (!CardioTargets.Contains(targetDef)) CardioTargets.Add(targetDef);
                         break;
                 }
             }
