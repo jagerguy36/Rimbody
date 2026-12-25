@@ -202,7 +202,7 @@ namespace Maux36.Rimbody
                     peak = Math.Max(peak, strengthParts[i]);
                 }
             }
-            float fi = (total + ((0.1f * ((float)RimbodySettings.PartCount - spread)) * peak)) / 4f;
+            float fi = (total + ((0.1f * ((float)RimbodySettings.PartCount - spread)) * peak)) * 0.4f;
             return strength * fi;
         }
 
