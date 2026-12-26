@@ -627,7 +627,7 @@
 						<pawnDirection>FaceSame</pawnDirection>
 						<animationType>Building</animationType>
 						<movingpartAnimOffset>
-							<north>(0,0,0.0)</north>
+							<north>(0,2.8,0)</north>
 							<east>(0,1.8,0)</east>
 							<south>(0,3.5,0)</south>
 							<west>(0,1.8,0)</west>
@@ -675,7 +675,7 @@
 						<movingpartAnimOffset>
 							<north>(0,3.5,0.25)</north>
 							<east>(-0.15,2.5,0.1)</east>
-							<south>(0,0,0.25)</south>
+							<south>(0,2.8,0.25)</south>
 							<west>(0.15,2.5,0.1)</west>
 						</movingpartAnimOffset>
 						<movingpartAnimPeak>
@@ -798,7 +798,7 @@
 						<pawnDirection>FaceSame</pawnDirection>
 						<animationType>Building</animationType>
 						<movingpartAnimOffset>
-							<north>(0,0,0.0)</north>
+							<north>(0,2.8,0)</north>
 							<east>(0,1.8,0)</east>
 							<south>(0,3.5,0)</south>
 							<west>(0,1.8,0)</west>
@@ -846,7 +846,7 @@
 						<movingpartAnimOffset>
 							<north>(0,3.5,0.25)</north>
 							<east>(-0.15,2.5,0.1)</east>
-							<south>(0,0,0.25)</south>
+							<south>(0,2.8,0.25)</south>
 							<west>(0.15,2.5,0.1)</west>
 						</movingpartAnimOffset>
 						<movingpartAnimPeak>

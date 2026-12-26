@@ -84,6 +84,7 @@ namespace Maux36.Rimbody
             {
                 FinishWorkout(compPhysique);
                 Rimbody_Utility.AddMemory(compPhysique, RimbodyWorkoutCategory.Strength, exWorkout.id);
+                if (pawn.carryTracker.CarriedThing != TargetThingA) return;
                 Rimbody_Utility.ReturnChunk(pawn, shouldReturn);
             });
             yield return workout;

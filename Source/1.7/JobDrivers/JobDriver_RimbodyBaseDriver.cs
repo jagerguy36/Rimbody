@@ -89,7 +89,7 @@ namespace Maux36.Rimbody
                 float tmpMemoryFactor = 1f;
                 if (category == RimbodyWorkoutCategory.Strength || category == RimbodyWorkoutCategory.Balance)
                 {
-                    tmpMemoryFactor = compPhysique.InMemory(ext.workouts[0].id) ? 0.9f : 1f;
+                    tmpMemoryFactor = compPhysique.InMemory(ext.workouts[i].id) ? 0.9f : 1f;
                 }
                 float tmpScore = tmpMemoryFactor * compPhysique.GetWorkoutScore(category, ext.workouts[i]);
                 if (tmpScore > score)

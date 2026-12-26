@@ -648,12 +648,12 @@ namespace Maux36.Rimbody
             if (fatDelta > 0f)
             {
                 if (BodyFat < RimbodySettings.fatThresholdThin + RimbodySettings.gracePeriod && newBodyFat >= RimbodySettings.fatThresholdThin + RimbodySettings.gracePeriod) return true;
-                else if (BodyFat < RimbodySettings.fatThresholdFat + RimbodySettings.gracePeriod && newBodyFat >= RimbodySettings.fatThresholdFat + fatThreshholdE + RimbodySettings.gracePeriod) return true;
+                else if (BodyFat < RimbodySettings.fatThresholdFat + fatThreshholdE + RimbodySettings.gracePeriod && newBodyFat >= RimbodySettings.fatThresholdFat + fatThreshholdE + RimbodySettings.gracePeriod) return true;
             }
             else if (fatDelta < 0f)
             {
                 if (BodyFat > RimbodySettings.fatThresholdThin - RimbodySettings.gracePeriod && newBodyFat <= RimbodySettings.fatThresholdThin - RimbodySettings.gracePeriod) return true;
-                else if (BodyFat > RimbodySettings.fatThresholdFat - RimbodySettings.gracePeriod && newBodyFat <= RimbodySettings.fatThresholdFat + fatThreshholdE - RimbodySettings.gracePeriod) return true;
+                else if (BodyFat > RimbodySettings.fatThresholdFat + fatThreshholdE - RimbodySettings.gracePeriod && newBodyFat <= RimbodySettings.fatThresholdFat + fatThreshholdE - RimbodySettings.gracePeriod) return true;
             }
 
             if (muscleDelta > 0f)
@@ -831,6 +831,7 @@ namespace Maux36.Rimbody
                     BodyFat = -1f;
                     MuscleMass = -1f;
                 }
+                if (Rimbody.StatModuleLoaded) brawn = GetBrawnValue();
                 return true;
             }
             return false;
